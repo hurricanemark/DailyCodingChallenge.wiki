@@ -4,14 +4,14 @@
 ***
 
 
-* **codechallenge_001.py**:
+* [**codechallenge_001.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_001.py):
 Given a list of numbers and a number k, return whether any two numbers from the list add up to k.
 For example, given [10, 15, 3, 7] and k of 17, return true since 10 + 7 is 17.
 
-* **codechallenge_003.py**: Given the root to a binary tree, implement serialize(root), which serializes the tree into a string,
+* [**codechallenge_003.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_003.py): Given the root to a binary tree, implement serialize(root), which serializes the tree into a string,
 and deserialize(s), which deserializes the string back into the tree.
 
-* **codechallenge_006.py**:  Given an array of integers and a number k, where 1 <= k <= length of the array,
+* [**codechallenge_006.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_006.py):  Given an array of integers and a number k, where 1 <= k <= length of the array,
 compute the maximum values of each subarray of length k.
 
 For example, given array = [10, 5, 2, 7, 8, 7] and k = 3,
@@ -25,13 +25,13 @@ and you do not need to store the results.
 You can simply print them out as you compute them.
 
 
-* **codechallenge_009.py**:  Given two singly linked lists that intersect at some point, find the intersecting node. The lists are non-cyclical.
+* [**codechallenge_009.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_009.py):  Given two singly linked lists that intersect at some point, find the intersecting node. The lists are non-cyclical.
 
 For example, given
 A = 3 -> 7 -> 8 -> 10 and
 B = 99 -> 1 -> 8 -> 10,
 return the node with value 8.
-* **codechallenge_011.py**:  You are given an M by N matrix consisting of booleans that represents a board.
+* [**codechallenge_011.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_011.py):  You are given an M by N matrix consisting of booleans that represents a board.
 Each True boolean represents a wall. Each False boolean represents a tile you can walk on.
 
 Given this matrix, a start coordinate, and an end coordinate, return the minimum number
@@ -39,12 +39,12 @@ of steps required to reach the end coordinate from the start. If there is no pos
 then return null. You can move up, left, down, and right. You cannot move through walls.
 You cannot wrap around the edges of the board.
 
-* **codechallenge_015.py**:  Given a singly linked list and an integer k, remove the kth last element from the list.
+* [**codechallenge_015.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_015.py):  Given a singly linked list and an integer k, remove the kth last element from the list.
 k is guaranteed to be smaller than the length of the list.
 
 The list is very long, so making more than one pass is prohibitively expensive.
 
-* **codechallenge_016.py**:  Given two strings, compute the edit distance between them.
+* [**codechallenge_016.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_016.py):  Given two strings, compute the edit distance between them.
 
 The edit distance between two strings refers to the minimum number of character insertions,
 deletions, and substitutions required to change one string to the other. For example, the
@@ -52,7 +52,7 @@ edit distance between 'kitten' and 'sitting' is three: substitute the 'k' for 's
 substitute the 'e' for 'i', and append a 'g'.
 
 
-* **codechallenge_020.py**:  Given an array of strictly the characters 'R', 'G', and 'B', segregate the values of
+* [**codechallenge_020.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_020.py):  Given an array of strictly the characters 'R', 'G', and 'B', segregate the values of
 the array so that all the Rs come first, the Gs come second, and the Bs come last.
 You can only swap elements of the array.
 
