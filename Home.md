@@ -1,6 +1,6 @@
-# Welcome to the DailyCodingChallenge wiki!
+> # Welcome to the DailyCodingChallenge wiki!
 
-**These interview questions was asked by Google:**
+## **These interview questions was asked by Google:**
 ***
 
 
