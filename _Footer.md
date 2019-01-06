@@ -1,1 +1,1 @@
-Suggestion can be directed to hurricanemark@gmail.com
+Suggestions can be directed to hurricanemark@gmail.com
