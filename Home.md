@@ -103,3 +103,15 @@ You have an N by N board. Write a function that, given N, returns
 the number of possible arrangements of the board where N queens can 
 be placed on the board without threatening each other, i.e. no two 
 queens share the same row, column, or diagonal.
+
+
+***
+
+These questions was asked by Uber
+
+* [**codechallenge_002.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_002.py):
+Given an array of integers, return a new array such that each element at index i of the new array is the product of all the numbers in the original array except the one at i.
+
+For example, if our input was `[1, 2, 3, 4, 5]`, the expected output would be `[120, 60, 40, 30, 24]`. If our input was [3, 2, 1], the expected output would be `[2, 3, 6]`.
+
+_Follow-up_: what if you can't use division?
