@@ -120,4 +120,31 @@ _Follow-up_: what if you can't use division?
 
 ### Asked by Jane Street
 
+* [**codechallenge_017.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_017.py):
+Suppose you are given a table of currency exchange rates, represented as a 2D array. 
+Determine whether there is a possible arbitrage: that is, whether there is some sequence 
+of trades you can make, starting with some amount A of any currency, so that you can 
+end up with some amount greater than A of that currency.
+
+There are no transaction costs and you can trade fractional quantities.
+
+
+### Asked by Quora
+
+* [**codechallenge_019.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_019.py):
+Given a string, find the palindrome that can be made by inserting the fewest number of characters 
+as possible anywhere in the word. If there is more than one palindrome of minimum length that can 
+be made, return the lexicographically earliest one (the first one alphabetically).
+
+For example, given the string "race", you should return "ecarace", since we can add three letters 
+to it (which is the smallest amount to make a palindrome). There are seven other palindromes that 
+can be made from "race" by adding three letters, but "ecarace" comes first alphabetically.
+As another example, given the string "google", you should return "elgoogle".
+
+
+### Asked by Dropbox
+
+* [**codechallenge_021.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_021.py):
+Given the root to a binary search tree, find the second largest node in the tree.
+
 
