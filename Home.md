@@ -1,5 +1,14 @@
 > # Welcome to the DailyCodingChallenge wiki!
 
+## **My favorites**
+***
+
+* [**codechallenge_008.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_008.py)
+* [**codechallenge_011.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_011.py)
+* [**codechallenge_022.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_022.py)
+* [**codechallenge_023.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_023.py)
+* [**codechallenge_026.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_026.py)
+
 ## **These interview questions was asked by Google:**
 ***
 
