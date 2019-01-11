@@ -139,6 +139,22 @@ queens share the same row, column, or diagonal.
 
 ## Others
 
+### Asked by Amazon
+
+* [**codechallenge_029.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_029.py):
+Implement a stack that has the following methods:
+
+-- push(val), which pushes an element onto the stack
+
+-- pop(), which pops off and returns the topmost element of the stack. 
+If there are no elements in the stack, then it should throw an error or return null.--
+
+-- max(), which returns the maximum value in the stack currently. 
+If there are no elements in the stack, then it should throw an error or return null.
+
+Each method should run in constant time.
+
+
 ### Asked by Uber
 
 * [**codechallenge_002.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_002.py):
