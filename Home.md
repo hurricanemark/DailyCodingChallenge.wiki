@@ -243,4 +243,7 @@ Given the list of flights `[('A', 'B'), ('A', 'C'), ('B', 'C'), ('C', 'A')]` and
 you should return the list `['A', 'B', 'C', 'A', 'C']` even though `['A', 'C', 'A', 'B', 'C']` is 
 also a valid itinerary. However, the first one is lexicographically smaller.
 
+### Asked by Sigma
 
+* [**codechallenge_031.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_031.py):
+Using a function rand5() that returns an integer from 1 to 5 (inclusive) with uniform probability, implement a function rand7() that returns an integer from 1 to 7 (inclusive).
