@@ -9,6 +9,7 @@
 * [**codechallenge_023.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_023.py)
 * [**codechallenge_026.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_026.py)
 * [**codechallenge_029.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_029.py)
+* [**codechallenge_033.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_033.py)
 
 ## **These interview questions was asked by Google:**
 ***
@@ -247,6 +248,16 @@ you should return null.
 Given the list of flights `[('A', 'B'), ('A', 'C'), ('B', 'C'), ('C', 'A')]` and starting airport `'A'`, 
 you should return the list `['A', 'B', 'C', 'A', 'C']` even though `['A', 'C', 'A', 'B', 'C']` is 
 also a valid itinerary. However, the first one is lexicographically smaller.
+
+* [**codechallenge_033.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_033.py)
+Given a array of numbers representing the stock prices of a company in 
+chronological order, write a function that calculates the maximum profit 
+you could have made from buying and selling that stock once. You must 
+buy before you can sell it.
+
+For example, given `[9, 11, 8, 5, 7, 10]`, you should return `5`, since you 
+could buy the stock at 5 dollars and sell it at 10 dollars.
+
 
 ### Asked by Sigma
 
