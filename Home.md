@@ -1,6 +1,7 @@
 > # Welcome to the DailyCodingChallenge wiki!
 
 ## **My favorites**
+If you like my contribution to these puzzles, give it a star.
 ***
 
 * [**codechallenge_008.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_008.py)
