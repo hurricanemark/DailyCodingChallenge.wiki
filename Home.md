@@ -264,3 +264,12 @@ could buy the stock at 5 dollars and sell it at 10 dollars.
 
 * [**codechallenge_031.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_031.py):
 Using a function rand5() that returns an integer from 1 to 5 (inclusive) with uniform probability, implement a function rand7() that returns an integer from 1 to 7 (inclusive).
+
+
+### Asked by Apple
+
+
+* [**codechallenge_036.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_036.py):
+Implement a queue using two stacks. Recall that a queue is a FIFO (first-in, first-out) 
+data structure with the following methods: enqueue, which inserts an element into the 
+queue, and dequeue, which removes it.
