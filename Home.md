@@ -15,7 +15,6 @@ If you like my contribution to these puzzles, give it a star.
 ## **These interview questions was asked by Google:**
 ***
 
-
 * [**codechallenge_001.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_001.py):
 Given a list of numbers and a number k, return whether any two numbers from the list add up to k.
 For example, given `[10, 15, 3, 7]` and k of 17, return true since 10 + 7 is 17.
@@ -273,3 +272,4 @@ Using a function rand5() that returns an integer from 1 to 5 (inclusive) with un
 Implement a queue using two stacks. Recall that a queue is a FIFO (first-in, first-out) 
 data structure with the following methods: enqueue, which inserts an element into the 
 queue, and dequeue, which removes it.
+
