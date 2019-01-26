@@ -11,6 +11,7 @@ If you like my contribution to these puzzles, give it a star.
 * [**codechallenge_026.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_026.py)
 * [**codechallenge_029.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_029.py)
 * [**codechallenge_033.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_033.py)
+* [**codechallenge_038.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_038.py):
 
 ## **These interview questions was asked by Google:**
 ***
@@ -174,6 +175,18 @@ Each method should run in constant time.
 Given a string, find the longest palindromic contiguous substring. If there are more than one with the maximum length, return any one.
 
 For example, the longest palindromic substring of `"aabcdcb"` is `"bcdcb"`. The longest palindromic substring of `"bananas"` is `"anana"`.
+
+* [**codechallenge_038.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_038.py):
+Given a string s and an integer k, break up the string into multiple texts such that 
+each text has a length of k or less. You must break it up so that words don't break 
+across lines. If there's no way to break the text up, then return null.
+
+You can assume that there are no spaces at the ends of the string and that there is
+exactly one space between each word.
+
+For example, given the string "the quick brown fox jumps over the lazy dog" and k = 10,
+you should return: ["the quick", "brown fox", "jumps over", "the lazy", "dog"].
+No string in the list has a length of more than 10.
 
 
 ### Asked by Uber
