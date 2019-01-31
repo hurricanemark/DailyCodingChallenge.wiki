@@ -11,7 +11,8 @@ If you like my contribution to these puzzles, give it a star.
 * [**codechallenge_026.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_026.py)
 * [**codechallenge_029.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_029.py)
 * [**codechallenge_033.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_033.py)
-* [**codechallenge_038.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_038.py):
+* [**codechallenge_038.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_038.py)
+* [**codechallenge_040.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_040.py)
 
 ## **These interview questions was asked by Google:**
 ***
