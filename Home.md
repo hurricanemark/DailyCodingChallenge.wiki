@@ -309,6 +309,14 @@ Given the multiset {15, 5, 20, 10, 35}, it would return false, since we can't sp
 up into two subsets that add up to the same sum.
 
 
+* [**codechallenge_044.py**](https://github.com/hurricanemark/DailyCodingChallenge/blob/master/codechallenge_044.py):
+Given a list of integers, return the largest product that can be made by multiplying any three integers.
+
+For example, if the list is [-10, -10, 5, 2], we should return 500, since that's -10 * -10 * 5.
+
+You can assume the list has at least three integers.
+
+
 
 ### Asked by Sigma
 
